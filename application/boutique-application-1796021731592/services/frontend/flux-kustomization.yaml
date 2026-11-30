@@ -1,0 +1,12 @@
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  name: boutique-application-1796021731592-frontend
+  namespace: flux-system
+spec:
+  interval: 5m
+  path: application/boutique-application-1796021731592/services/frontend
+  prune: true
+  sourceRef:
+    kind: GitRepository
+    name: flux-system
