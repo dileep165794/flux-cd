@@ -1,0 +1,3 @@
+images:
+  repository: "cloud-build.cav-test.com/boutique"
+  tag: "7"
