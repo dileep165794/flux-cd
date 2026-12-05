@@ -14,5 +14,5 @@ spec:
         name: boutique
   values:
     images:
-      repository: "local-build.cav-test.com/ci-cd-testing/frontend"
-      tag: "8"
+      repository: "cloud-build.cav-test.com/boutique"
+      tag: "7"
