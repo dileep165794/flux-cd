@@ -8,10 +8,11 @@ spec:
   chart:
     spec:
       chart: helm-chart/
+      reconcileStrategy: Revision
       sourceRef:
         kind: GitRepository
         name: boutique
   values:
     images:
-      repository: "cloud-build.cav-test.com/boutique"
-      tag: "7"
+      repository: "local-build.cav-test.com/ci-cd-testing/frontend"
+      tag: "8"
