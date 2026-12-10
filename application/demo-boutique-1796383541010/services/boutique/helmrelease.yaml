@@ -14,5 +14,5 @@ spec:
         name: boutique
   values:
     images:
-      repository: "cloud-build.cav-test.com/boutique  "
+      repository: "cloud-build.cav-test.com/boutique"
       tag: "7"
