@@ -2,7 +2,7 @@ apiVersion: helm.toolkit.fluxcd.io/v2
 kind: HelmRelease
 metadata:
   name: frontend
-  namespace: boutique
+  namespace: frontend
 spec:
   interval: 5m
   chart:
@@ -14,5 +14,5 @@ spec:
         name: frontend
   values:
     images:
-      repository: "us-central1-docker.pkg.dev/google-samples/microservices-demo"
-      tag: ""
+      repository: "cloud-build.cav-test.com/boutique"
+      tag: "7"
