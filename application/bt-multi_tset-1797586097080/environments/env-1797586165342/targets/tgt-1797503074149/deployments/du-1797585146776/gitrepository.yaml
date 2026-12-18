@@ -1,0 +1,10 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: src-du-1797585146776
+  namespace: boutique
+spec:
+  interval: 5m
+  url: https://github.com/Shiv0308/microservices-demo.git
+  ref:
+    branch: microservices
