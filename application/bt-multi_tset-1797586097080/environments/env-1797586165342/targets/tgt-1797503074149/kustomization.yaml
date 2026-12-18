@@ -3,4 +3,5 @@ kind: Kustomization
 resources:
 - namespaces/boutique.yaml
 - deployments/du-1797585146776
+- deployments/du-1797585980809
 - deployments/du-1797586037200
