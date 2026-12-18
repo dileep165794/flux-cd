@@ -1,0 +1,26 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: boutique-frontend
+  namespace: boutique
+spec:
+  interval: 5m
+  releaseName: boutique-frontend
+  timeout: 10m
+  install:
+    remediation:
+      retries: 3
+  upgrade:
+    remediation:
+      retries: 3
+  chart:
+    spec:
+      chart: ./helm-charts/frontend
+      reconcileStrategy: Revision
+      sourceRef:
+        kind: GitRepository
+        name: src-du-1797579460014
+  values:
+    images:
+      repository: us-central1-docker.pkg.dev/google-samples/microservices-demo
+      tag: v0.10.5

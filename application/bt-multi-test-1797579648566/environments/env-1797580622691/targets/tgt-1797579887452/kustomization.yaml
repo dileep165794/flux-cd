@@ -4,3 +4,4 @@ resources:
 - namespaces/boutique.yaml
 - deployments/du-1797579098259
 - deployments/du-1797579341821
+- deployments/du-1797579460014
