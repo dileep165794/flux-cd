@@ -1,0 +1,22 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: boutique-paymentservice
+  namespace: boutique
+spec:
+  interval: 5m
+  releaseName: boutique-paymentservice
+  timeout: 10m
+  install:
+    remediation:
+      retries: 3
+  upgrade:
+    remediation:
+      retries: 3
+  chart:
+    spec:
+      chart: ./helm-charts/paymentservice
+      reconcileStrategy: Revision
+      sourceRef:
+        kind: GitRepository
+        name: src-du-1797838034818
